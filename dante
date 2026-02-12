@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>San Valentín ❤️</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #ffe6f0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        margin-top: 100px;
+    }
+
+    h1 {
+        color: #d63384;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        margin: 10px;
+        cursor: pointer;
+        border: none;
+        border-radius: 10px;
+    }
+
+    #yesBtn {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    #noBtn {
+        background-color: #6c757d;
+        color: white;
+        position: absolute;
+    }
+
+    #loveMessage {
+        display: none;
+        margin-top: 50px;
+    }
+
+    img {
+        width: 200px;
+        margin: 10px;
+        border-radius: 15px;
+    }
+</style>
+</head>
+<body>
+
+<div class="container" id="question">
+    <h1>¿Quieres ser mi San Valentín? ❤️</h1>
+    <button id="yesBtn" onclick="showLove()">Sí 💖</button>
+    <button id="noBtn" onmouseover="moveNo()">No 😢</button>
+</div>
+
+<div id="loveMessage">
+    <h1>Te amo 💘</h1>
+    <h2>Eres el amor de mi vida ❤️</h2>
+    <img src="https://via.placeholder.com/200x200.png?text=Foto+1">
+    <img src="https://via.placeholder.com/200x200.png?text=Foto+2">
+    <img src="https://via.placeholder.com/200x200.png?text=Foto+3">
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("question").style.display = "none";
+    document.getElementById("loveMessage").style.display = "block";
+}
+
+function moveNo() {
+    const button = document.getElementById("noBtn");
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 50);
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
